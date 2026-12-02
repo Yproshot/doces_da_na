@@ -102,14 +102,14 @@ input {
 .nav-order {
   padding: 11px 16px;
   border-radius: 7px;
-  background: var(--accent);
+  background: #EA1D2C;
   color: #fff;
   transition: background 150ms ease;
 }
 
 .nav-order:hover,
 .order-ifood:hover {
-  background: var(--accent-dark);
+  background: #EA1D2C;
 }
 
 .menu-toggle {
@@ -274,18 +274,18 @@ input {
 
 .order-ifood {
   border-color: var(--accent);
-  background: var(--accent);
+  background: #EA1D2C;
   color: #fff;
 }
 
 .order-99 {
-  background: #fff;
+  background: #FFDD00;
   color: var(--ink);
 }
 
 .order-99:hover {
   border-color: #222;
-  background: #f7f7f7;
+  background: #FFDD00;
 }
 
 .search-box {
