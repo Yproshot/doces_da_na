@@ -279,13 +279,13 @@ input {
 }
 
 .order-99 {
-  background: #fff;
+  background: #FFDD00;
   color: var(--ink);
 }
 
 .order-99:hover {
   border-color: #222;
-  background: #f7f7f7;
+  background: #FFDD00;
 }
 
 .search-box {
